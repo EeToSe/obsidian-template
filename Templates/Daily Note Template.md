@@ -1,0 +1,5 @@
+---
+tags:
+  - daily
+created: {{date}}
+---

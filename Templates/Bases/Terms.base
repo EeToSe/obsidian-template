@@ -1,0 +1,12 @@
+filters:
+  and:
+    - categories.contains(link("Terms"))
+    - '!file.name.contains("Template")'
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - created
+    columnSize:
+      file.name: 156
